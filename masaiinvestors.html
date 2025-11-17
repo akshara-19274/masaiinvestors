@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Investors</title>
+    
+    <!-- Removed the custom font -->
+
+    <style>
+        /* No CSS reset */
+
+        body {
+            font-family: Arial, sans-serif; /* Using a default font */
+            background-color: #f8f9fa; 
+            color: #333;
+            /* Removed body padding */
+        }
+
+        /* This is the main container */
+        .investor-container {
+            display: flex;
+            flex-wrap: wrap; 
+            justify-content: center; 
+            
+            /* Removed max-width and margin:auto */
+            /* Added width and margin to hold exactly 4 cards per row */
+            width: 1080px; /* Each card is 250px + 10px margin left + 10px margin right = 270px. 270 * 4 = 1080px */
+            margin: 0 auto; /* This will center the container */
+        }
+
+        /* This is for each investor card */
+        .investor-card {
+            width: 250px; /* Using px */
+            margin: 10px; /* Simpler margin */
+            padding: 15px; /* Simpler padding */
+            background-color: white;
+            border-radius: 10px; /* Simpler border-radius */
+            /* Removed box-shadow and transition */
+            
+            /* Using flex to stack items inside the card */
+            display: flex;
+            flex-direction: column;
+            align-items: center; 
+        }
+
+        /* Removed the hover effect */
+
+        /* --- SELECTORS --- */
+
+        /* Using a new class for the investor image */
+        .investor-image {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            margin-bottom: 10px; 
+        }
+
+        /* Styling the name */
+        .investor-card h3 {
+            font-size: 18px;
+            margin-bottom: 5px;
+        }
+
+        /* Styling the job title */
+        .investor-card p {
+            font-size: 14px;
+            color: grey; /* Using a color name */
+            margin-bottom: 15px;
+            /* Removed flex-grow: 1, so cards might be uneven heights */
+        }
+
+        /* Styling the company logo */
+        .logo {
+            width: 100px;
+            /* Removed height and object-fit for simplicity */
+        }
+
+        /* Removed the responsive media query */
+
+    </style>
+</head>
+<body>
+
+    <!-- This is the main Flexbox container -->
+    <div class="investor-container">
+
+        <!-- Card 1 -->
+        <div class="investor-card">
+            <!-- Added class="investor-image" -->
+            <img class="investor-image" src="https://masai-website-images.s3.ap-south-1.amazonaws.com/Vijay_Shekhar_Sharma_Paytm_96f52579b8.jpg" alt="Vijay Shekhar Sharma">
+            <h3>Vijay Shekhar Sharma</h3>
+            <p>Founder & CEO</p>
+            <img class="logo" src="https://cdn.masaischool.com/masai-website/paytm_rect_06df45a24f.svg" alt="Paytm Logo">
+        </div>
+
+        <!-- Card 2 -->
+        <div class="investor-card">
+            <img class="investor-image" src="https://cdn.masaischool.com/masai-website/Rectangle_427_637d69bb57.png" alt="Kunal Shah">
+            <h3>Kunal Shah</h3>
+            <p>Founder</p>
+            <img class="logo" src="https://cdn.masaischool.com/masai-website/cred_0a47d7b4f8.png" alt="CRED Logo">
+        </div>
+
+        <!-- Card 3 -->
+        <div class="investor-card">
+            <img class="investor-image" src="https://cdn.masaischool.com/masai-website/amrish_rau_pine_labs_144e5e587c.jpg" alt="Amrish Rau">
+            <h3>Amrish Rau</h3>
+            <p>CEO</p>
+            <img class="logo" src="https://cdn.masaischool.com/masai-website/pine_labs_0aa2407434.png" alt="Pine Labs Logo">
+        </div>
+
+        <!-- Card 4 -->
+        <div class="investor-card">
+            <img class="investor-image" src="https://cdn.masaischool.com/masai-website/Sampad_swain_Instamojo_f12bf6341e.jpg" alt="Sampad Swain">
+            <h3>Sampad Swain</h3>
+            <p>Co-Founder & CEO</p>
+            <img class="logo" src="https://cdn.masaischool.com/masai-website/instamojo_8763e704f7.png" alt="Instamojo Logo">
+        </div>
+
+        <!-- Card 5 -->
+        <div class="investor-card">
+            <img class="investor-image" src="https://cdn.masaischool.com/masai-website/Ankush_Sachdeva_Sharechat_4e44dbbe6b.jpg" alt="Ankush Sachdeva">
+            <h3>Ankush Sachdeva</h3>
+            <p>Co-Founder & CEO</p>
+            <img class="logo" src="https://cdn.masaischool.com/masai-website/sharechat_rect_73d95cd4e1.svg" alt="ShareChat Logo">
+        </div>
+
+        <!-- Card 6 -->
+        <div class="investor-card">
+            <img class="investor-image" src="https://cdn.masaischool.com/masai-website/bhanu_pratap_singh_sharechat_11fdd7b47a.jpg" alt="Bhanu Pratap Singh">
+            <h3>Bhanu Pratap Singh</h3>
+            <p>Co-Founder & CTO</p>
+            <img class="logo" src="https://cdn.masaischool.com/masai-website/sharechat_rect_73d95cd4e1.svg" alt="ShareChat Logo">
+        </div>
+
+        <!-- Card 7 -->
+        <div class="investor-card">
+            <img class="investor-image" src="https://cdn.masaischool.com/masai-website/farid_ahsan_sharechat_1251f28141.png" alt="Farid Ahsan">
+            <h3>Farid Ahsan</h3>
+            <p>Co-Founder & COO</p>
+            <img class="logo" src="https://cdn.masaischool.com/masai-website/sharechat_rect_73d95cd4e1.svg" alt="ShareChat Logo">
+        </div>
+
+        <!-- Card 8 -->
+        <div class="investor-card">
+            <img class="investor-image" src="https://cdn.masaischool.com/masai-website/Amit_Kumar_Agarwal_Nobroker_a8a279ad91.jpg" alt="Amit Kumar Agarwal">
+            <h3>Amit Kumar Agarwal</h3>
+            <p>Founder & CEO</p>
+            <img class="logo" src="https://cdn.masaischool.com/masai-website/nobroker_rect_28c9778c30.svg" alt="NoBroker Logo">
+        </div>
+
+    </div> <!-- End of .investor-container -->
+
+</body>
+</html>
